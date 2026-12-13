@@ -17,7 +17,7 @@ const ContactMe = () => {
             </li>
             <li className="flex items-center gap-[5px] max-md:justify-center">
               <FontAwesomeIcon icon={faLocationDot} className="text-xl"/>
-              <span>11 Street, behind the Old Post Office</span>
+              <span>11 Street, the Old Post Office</span>
             </li>
             <li className="flex items-center gap-[5px] max-md:justify-center">
               <FontAwesomeIcon icon={faWhatsapp} className="text-xl"/>

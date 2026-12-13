@@ -47,7 +47,7 @@ const cartReducer = (state = initialState, action) => {
         ...state,
         items: state.items.map((item) =>
           item.id === action.payload
-            ? {...item, quantity: item.quantity - 1}
+            ? {...item, quantity: item.quantity - 1 < 0 ? 0 : item.quantity - 1}
             : item,
         ),
       };

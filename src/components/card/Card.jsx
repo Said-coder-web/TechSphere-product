@@ -40,8 +40,8 @@ const Card = ({ id, name, image, imageHover, warranty, rating, price, action }) 
       <h3 className="font-[600]  text-white">{name}</h3>
       <Stars rating={rating} />
       <h4 className="text-sm opacity-60">{warranty}</h4>
-      <div className="price text-blue-700 text-xl font-[600]">${price}</div>
-      <button onClick={handelAddToCart} className="add-car bg-blur overflow-hidden w-fit ml-auto mr-0 py-[8px] px-[16px] text-sm font-[300] flex items-center gap-[5px] text-blue-800">
+      <div className="price text-blue-400 text-xl font-[600]">${price}</div>
+      <button onClick={handelAddToCart} className="add-car py-[8px] px-[16px] text-sm font-[300] flex items-center justify-center gap-[5px] text-gray-200 bg-(--blue) rounded-xl">
         <FontAwesomeIcon icon={faShoppingCart} />
         <span>Add to Car</span>
       </button>

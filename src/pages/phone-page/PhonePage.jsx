@@ -25,7 +25,7 @@ const PhonePage = () => {
       <div className="container">
         <TitelItems text={'Phones'} />
 
-        <div className="cards  grid grid-cols-[repeat(auto-fit,_minmax(200px,_1fr))] gap-[20px]">
+        <div className="cards  grid grid-cols-[repeat(auto-fit,_minmax(250px,_1fr))] gap-[20px]">
           {loading && <Loading />}
           {!loading && error && <p>Error: {error}</p>}
 

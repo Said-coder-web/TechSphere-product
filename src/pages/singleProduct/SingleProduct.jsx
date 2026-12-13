@@ -25,11 +25,6 @@ function SingleProduct() {
 
   const currQuantity = items.find(item => item.id === data.id) || []
 
-  useEffect(() => {
-    console.log(currQuantity.quantity);
-  }, [items])
-
-
   return (
     <main className="single-page py-[30px]">
       <div className="container flex gap-[50px] max-md:flex-col">

@@ -59,7 +59,7 @@ const Cart = () => {
                         <h2 className="text-2xl">{item.title}</h2>
                         <Stars rating={item.rating} />
                         <div className="price flex items-end gap-1.25">
-                          <span className="text-xl font-bold text-blue-700">${finalyPrice(item.price, item.discountPercentage)}</span>
+                          <span className="text-xl font-bold text-blue-400">${finalyPrice(item.price, item.discountPercentage)}</span>
                           <del className="text-[14px] opacity-70">${item.price}</del>
                         </div>
                       </div>
